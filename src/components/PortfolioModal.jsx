@@ -11,6 +11,11 @@ import { forexMistakesContent } from '../data/articles/forexMistakes'
 import { movingAveragesContent } from '../data/articles/movingAverages'
 import { storageCaseStudyContent } from '../data/articles/storageCaseStudy'
 import { plumbingCaseStudyContent } from '../data/articles/plumbingCaseStudy'
+import { tradeSettlementContent } from '../data/articles/tradeSettlement'
+import { otcTradingContent } from '../data/articles/otcTrading'
+import { storeCryptoSafelyContent } from '../data/articles/storeCryptoSafely'
+import { tokenizedRealEstateContent } from '../data/articles/tokenizedRealEstate'
+import { cryptoRegulationContent } from '../data/articles/cryptoRegulation'
 
 const ARTICLES = {
   'bitcoin-halving': bitcoinHalvingContent,
@@ -20,6 +25,11 @@ const ARTICLES = {
   'moving-averages': movingAveragesContent,
   'storage-case-study': storageCaseStudyContent,
   'plumbing-case-study': plumbingCaseStudyContent,
+  'trade-settlement': tradeSettlementContent,
+  'otc-trading': otcTradingContent,
+  'store-crypto-safely': storeCryptoSafelyContent,
+  'tokenized-real-estate': tokenizedRealEstateContent,
+  'crypto-regulation': cryptoRegulationContent,
 }
 
 const AD_MOCKUPS = {

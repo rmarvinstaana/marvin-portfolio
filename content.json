@@ -143,10 +143,53 @@
     "sectionSubtitle": "Eight years of turning market noise into content that converts, and lately, into deals.",
     "jobs": [
       {
+        "id": "job-tm2",
+        "title": "Senior Content Writer",
+        "company": "ThinkMarkets",
+        "period": "OCT 2026 – PRESENT",
+        "location": "Remote",
+        "badges": [
+          { "label": "Paid ads", "variant": "amber" },
+          { "label": "Social media", "variant": "amber" },
+          { "label": "SEO", "variant": "amber" },
+          { "label": "Market news", "variant": "amber" },
+          { "label": "Paid campaigns", "variant": "amber" }
+        ],
+        "bullets": [
+          "Write and manage paid ad copy across search and social for ThinkMarkets' trading and investment audience.",
+          "Produce SEO-optimized market news content covering FX, indices, commodities, and crypto to support organic reach and brand authority.",
+          "Run social media content for the brand, turning market-moving events into timely, shareable posts.",
+          "Plan and execute paid campaigns end to end, from concept through creative brief to performance review.",
+          "Write scripts and storyboards for brand video campaigns, including the ThinkMarkets Kuwait hero film."
+        ]
+      },
+      {
+        "id": "job-gvrn",
+        "title": "Content Writer",
+        "company": "GVRN.AI",
+        "period": "JAN 2026 – PRESENT",
+        "location": "Remote",
+        "bullets": [
+          "Write SEO-optimized blog posts and guest posts on crypto governance, compliance, and legal infrastructure for Web3 founders.",
+          "Run keyword research and content gap analysis to shape the content roadmap around founder-facing legal and governance topics."
+        ]
+      },
+      {
+        "id": "job-uptrade",
+        "title": "Content Writer",
+        "company": "UpTrade",
+        "period": "JAN 2026 – PRESENT",
+        "location": "Remote",
+        "bullets": [
+          "Write SEO-optimized blog posts and guest posts on crypto and trading topics for UpTrade's audience.",
+          "Run keyword research and content gap analysis to guide UpTrade's content calendar and close ranking gaps against competitors."
+        ]
+      },
+      {
         "id": "job-1",
         "title": "Head of Content",
         "company": "mb.io (MultiBank Group)",
-        "period": "DEC 2025 – PRESENT",
+        "period": "DEC 2025 – OCT 2026",
         "location": "Dubai, UAE",
         "badges": [
           {
@@ -529,6 +572,7 @@
           "Firebase",
           "Google Analytics",
           "Looker Studio",
+          "Ahrefs",
           "React (working knowledge)",
           "HTML/CSS (working knowledge)"
         ]
@@ -561,7 +605,8 @@
       "Blog Posts",
       "Newsletter",
       "Ad Copy",
-      "UI/UX Copy"
+      "UI/UX Copy",
+      "Video / Script"
     ],
     "items": [
       {
@@ -803,6 +848,78 @@
         "theme": "mix",
         "link": "https://play.google.com/store/apps/details?id=com.multibank.app",
         "ctaLabel": "View on Google Play →"
+      },
+      {
+        "id": "blog-5",
+        "index": "16",
+        "title": "How Crypto Trade Settlement Works",
+        "category": "Blog Posts",
+        "tag": "Article / UpTrade",
+        "description": "A deep-dive guide on crypto settlement: T+0, T+1, and atomic settlement compared, settlement risk, and how desks manage exposure on large OTC trades.",
+        "glyph": "⚙️",
+        "theme": "mix",
+        "modalId": "trade-settlement",
+        "link": null
+      },
+      {
+        "id": "blog-6",
+        "index": "17",
+        "title": "How Crypto OTC Trading Works",
+        "category": "Blog Posts",
+        "tag": "Article / UpTrade",
+        "description": "A quote-to-settlement walkthrough of crypto OTC trading: RFQs, negotiation, execution, and settlement, with a comparison against exchange trading.",
+        "glyph": "🤝",
+        "theme": "mix",
+        "modalId": "otc-trading",
+        "link": null
+      },
+      {
+        "id": "blog-7",
+        "index": "18",
+        "title": "How to Store Crypto Safely",
+        "category": "Blog Posts",
+        "tag": "Article / UpTrade",
+        "description": "A practical security guide covering cold storage, recovery phrase protection, and the most common mistakes that lose funds.",
+        "glyph": "🔒",
+        "theme": "mix",
+        "modalId": "store-crypto-safely",
+        "link": null
+      },
+      {
+        "id": "blog-8",
+        "index": "19",
+        "title": "Tokenized Real Estate: Structure and Regulation",
+        "category": "Blog Posts",
+        "tag": "Article / GVRN.AI",
+        "description": "How tokenized real estate actually works: the SPV behind the token, the three token models, and how the US, EU, and Singapore regulate the underlying rights.",
+        "glyph": "🏢",
+        "theme": "mix",
+        "modalId": "tokenized-real-estate",
+        "link": null
+      },
+      {
+        "id": "blog-9",
+        "index": "20",
+        "title": "Crypto Regulation by Jurisdiction",
+        "category": "Blog Posts",
+        "tag": "Article / GVRN.AI",
+        "description": "A six-jurisdiction comparison for Web3 founders structuring by entity role: operating company, token issuer, and governance foundation.",
+        "glyph": "⚖️",
+        "theme": "mix",
+        "modalId": "crypto-regulation",
+        "link": null
+      },
+      {
+        "id": "video-1",
+        "index": "21",
+        "title": "ThinkMarkets Kuwait Brand Film",
+        "category": "Video / Script",
+        "tag": "Video / Script / ThinkMarkets",
+        "description": "Script and storyboard for ThinkMarkets' Kuwait hero brand film, from concept through shot-by-shot storyboarding to final cut.",
+        "glyph": "🎬",
+        "theme": "blue",
+        "link": "https://youtu.be/LdNQfTlZHNg",
+        "ctaLabel": "Watch the film →"
       }
     ]
   },
