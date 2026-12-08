@@ -164,28 +164,6 @@
         ]
       },
       {
-        "id": "job-gvrn",
-        "title": "Content Writer",
-        "company": "GVRN.AI",
-        "period": "JAN 2026 – PRESENT",
-        "location": "Remote",
-        "bullets": [
-          "Write SEO-optimized blog posts and guest posts on crypto governance, compliance, and legal infrastructure for Web3 founders.",
-          "Run keyword research and content gap analysis to shape the content roadmap around founder-facing legal and governance topics."
-        ]
-      },
-      {
-        "id": "job-uptrade",
-        "title": "Content Writer",
-        "company": "UpTrade",
-        "period": "JAN 2026 – PRESENT",
-        "location": "Remote",
-        "bullets": [
-          "Write SEO-optimized blog posts and guest posts on crypto and trading topics for UpTrade's audience.",
-          "Run keyword research and content gap analysis to guide UpTrade's content calendar and close ranking gaps against competitors."
-        ]
-      },
-      {
         "id": "job-1",
         "title": "Head of Content",
         "company": "mb.io (MultiBank Group)",
@@ -244,6 +222,28 @@
           "Managed and mentored a distributed content team across multiple regions, shipping compliance-approved creative on schedule.",
           "Turned FX, metals, indices, and crypto market analysis into campaigns that lifted click-through rate (CTR) from 0.75% to 9% and grew deposits and trading volume.",
           "Wrote user interface and user experience (UI/UX) microcopy for the Introducing Broker (IB) Portal, Client Portal, and mobile app."
+        ]
+      },
+      {
+        "id": "job-uptrade",
+        "title": "Content Writer",
+        "company": "UpTrade",
+        "period": "JAN 2026 – PRESENT",
+        "location": "Remote",
+        "bullets": [
+          "Write SEO-optimized blog posts and guest posts on crypto and trading topics for UpTrade's audience.",
+          "Run keyword research and content gap analysis to guide UpTrade's content calendar and close ranking gaps against competitors."
+        ]
+      },
+      {
+        "id": "job-gvrn",
+        "title": "Content Writer",
+        "company": "GVRN.AI",
+        "period": "JAN 2026 – PRESENT",
+        "location": "Remote",
+        "bullets": [
+          "Write SEO-optimized blog posts and guest posts on crypto governance, compliance, and legal infrastructure for Web3 founders.",
+          "Run keyword research and content gap analysis to shape the content roadmap around founder-facing legal and governance topics."
         ]
       },
       {
